@@ -1,0 +1,4 @@
+# Netlify serves the copy built for the site root; GitHub Pages uses the files at the top level.
+[build]
+  command = ""
+  publish = "netlify-site"
